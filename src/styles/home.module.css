@@ -1,0 +1,52 @@
+.home {
+  width: 99%;
+  height: fit-content;
+  margin: auto;
+}
+
+.storeContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.storeCard {
+  width: 30%;
+  height: fit-content;
+  margin: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 0.1px solid rgba(34, 34, 34, 0.024);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  background-color: #f8f9fa;
+}
+.homeStorePicture {
+  width: 50%;
+  border-radius: 20px;
+}
+.checkMenuBtn {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 0.1px solid rgba(0, 0, 0, 0.02);
+  height: 28px;
+  width: 80px;
+  cursor: pointer;
+  margin: 10px auto;
+  border-radius: 10px;
+  display: block;
+  text-decoration: none;
+  font-size: 10px;
+  text-align: center;
+  align-content: center;
+  background-color: #e9ecef;
+  color: #343a40;
+}
+
+.checkMenuBtn:hover {
+  background-color: #dee2e6;
+  color: #343a40;
+}

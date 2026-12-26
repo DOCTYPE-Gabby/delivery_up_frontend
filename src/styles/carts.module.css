@@ -1,0 +1,60 @@
+.cartContainer {
+  width: 90%;
+  flex: 1;
+  margin: 20px auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cartContainer > button {
+  width: 180px;
+  height: 28px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  border: 0.1px solid rgba(0, 0, 0, 0.037);
+  margin: 15px;
+  cursor: pointer;
+}
+
+.cartContainer > button:hover {
+  background-color: rgba(240, 248, 255, 0.533);
+}
+
+.cartCard {
+  border: 0.3px solid rgba(20, 20, 20, 0.039);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  width: 80%;
+  margin: 5px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 5px;
+  flex: 1;
+}
+
+.cartCard > p {
+  padding: 3px;
+}
+
+.emptyCart {
+  margin: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.emptyCart > button {
+  width: 180px;
+  height: 28px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  border: 0.1px solid rgba(0, 0, 0, 0.037);
+  margin-bottom: 15px;
+  cursor: pointer;
+  margin-top: 50px;
+}

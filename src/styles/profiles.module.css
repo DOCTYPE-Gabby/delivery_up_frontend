@@ -1,0 +1,74 @@
+.profilePage {
+  height: fit-content;
+  width: 45%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin: 5% auto;
+  border-radius: 30px;
+  padding: 2%;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.profileForm {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+
+.profileForm > button {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 0.1px solid rgba(0, 0, 0, 0.02);
+  height: 26px;
+  width: 60px;
+  cursor: pointer;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.profileInfo > input {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 0.1px solid rgba(0, 0, 0, 0.02);
+  margin: 0 10px;
+  height: 23px;
+  text-indent: 3px;
+  border-radius: 10px;
+}
+
+.profilePhoto {
+  display: flex;
+  justify-content: center;
+}
+
+.profilePicture {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  position: relative;
+}
+
+.editIcon {
+  width: 25px;
+  height: 25px;
+  background-image: url("/imgs/edit.svg");
+  background-repeat: no-repeat;
+  display: none;
+  position: absolute;
+  top: 55%;
+  left: 55%;
+  transform: translate(-55%, -55%);
+}
+
+.editing:hover .editIcon {
+  display: block;
+  cursor: pointer;
+}

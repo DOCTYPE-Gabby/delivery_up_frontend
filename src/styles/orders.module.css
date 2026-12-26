@@ -1,0 +1,36 @@
+.ordersContainer {
+  width: 95%;
+  margin: 10px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+.orderCard {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  max-width: 600px;
+}
+
+.itemRow {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ordersItemsList {
+  display: flex;
+  flex-direction: column;
+
+  gap: 2px;
+}
+
+.ordersItemsList > p {
+  width: 200px;
+  display: block;
+  padding: 0 10px;
+}
